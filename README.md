@@ -6,7 +6,7 @@
 
 🔗 Live Website: https://kartly-website.netlify.app/
 
-E-commerce storefront for Milestone Project 2, built with React, Vite, React Router, Context API and custom CSS. Products come live from https://fakestoreapi.com.
+E-commerce storefront for Milestone Project 2, built with React, Vite, React Router, Context API and custom CSS. 
 
 ## Features
 Product grid with images, prices and ratings; search; category filter; price sorting; details page; cart with quantity controls, totals and navbar badge; localStorage persistence; loading, error and empty states; checkout with form validation and order confirmation; 404 page; responsive layout.
