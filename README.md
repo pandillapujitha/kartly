@@ -2,9 +2,7 @@
 
 ## 🌐 Live Demo
 
-🚀 **Kartly – Online Shopping Website**
-
-[Click here to visit Kartly](https://kartly-website.netlify.app/)
+🚀 [Click here to visit Kartly](https://kartly-website.netlify.app/)
 
 🔗 Live Website: https://kartly-website.netlify.app/
 
