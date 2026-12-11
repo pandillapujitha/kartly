@@ -1,5 +1,13 @@
 # KARTLY
 
+## 🌐 Live Demo
+
+🚀 **Kartly – Online Shopping Website**
+
+[Click here to visit Kartly](https://kartly-website.netlify.app/)
+
+🔗 Live Website: https://kartly-website.netlify.app/
+
 E-commerce storefront for Milestone Project 2, built with React, Vite, React Router, Context API and custom CSS. Products come live from https://fakestoreapi.com.
 
 ## Features
